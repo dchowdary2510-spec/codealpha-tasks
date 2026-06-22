@@ -1,12 +1,12 @@
 {
-    "What is Python?": "Python is a high-level programming language known for its simple syntax.",
-    "What is AI?": "AI stands for Artificial Intelligence, which is the simulation of human intelligence in machines.",
-    "What is Machine Learning?": "Machine Learning is a subset of AI that learns from data.",
-    "What is Streamlit?": "Streamlit is a Python framework used to build web applications.",
-    "Who developed Python?": "Python was developed by Guido van Rossum.",
-    "What is Java?": "Java is an object-oriented programming language.",
-    "What is C++?": "C++ is a powerful programming language used in software and game development.",
-    "What is Data Science?": "Data Science is the field of extracting insights from data.",
-    "What is a Database?": "A database is an organized collection of data.",
-    "What is SQL?": "SQL is a language used to manage and query databases."
+    "What is Python?": "Python is a high-level, interpreted programming language with simple syntax. It's widely used for web development, data science, AI/ML, and automation.",
+    "What is AI?": "AI (Artificial Intelligence) is the simulation of human intelligence by machines. It enables computers to learn, reason, and solve problems.",
+    "What is Machine Learning?": "Machine Learning is a subset of AI that allows systems to learn and improve from data without explicit programming.",
+    "What is Streamlit?": "Streamlit is a Python library for building interactive web applications and data dashboards quickly without frontend expertise.",
+    "Who developed Python?": "Python was developed by Guido van Rossum and first released in 1991.",
+    "What is Java?": "Java is an object-oriented programming language known for its 'write once, run anywhere' principle through the Java Virtual Machine (JVM).",
+    "What is C++?": "C++ is a powerful, compiled programming language used in system software, game engines, and high-performance computing.",
+    "What is Data Science?": "Data Science combines statistics, mathematics, and programming to extract insights from data and support decision-making.",
+    "What is a Database?": "A database is an organized collection of data stored electronically, allowing efficient storage, retrieval, and management of information.",
+    "What is SQL?": "SQL (Structured Query Language) is a standardized language used to manage, query, and manipulate data in relational databases."
 }
